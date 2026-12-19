@@ -17,7 +17,7 @@ I build web applications and am growing my work in machine learning. This semest
 |---|---|---|
 | [hotel-platform](https://github.com/Ashika-valencia/hotel-platform) | Full-stack hotel booking platform with role-based access for guests, staff and admins | React, Node.js, Express, MongoDB, JWT |
 | [Movie ticket booking app](https://github.com/Ashika-valencia/Movie_ticket_management_system) | Browse movies, pick seats and check out ([live demo](https://ashika-valencia.github.io/Movie_ticket_management_system/)) | Angular, Angular Material, TypeScript |
-| [Personal portfolio](https://github.com/Ashika-valencia/Personal-Portfolio) | My portfolio site ([live](https://personal-portfolio-gamma-rouge-28.vercel.app)) | Next.js, TypeScript, Tailwind CSS |
+| [Personal portfolio](https://github.com/Ashika-valencia/Personal-Portfolio) | My portfolio site ([live](https://personal-portfolio-six-lovat-51.vercel.app)) | Next.js, TypeScript, Tailwind CSS |
 
 ### 📫 Contact
 
